@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="christmas">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Beginner's guide to the Olympus OM-D E-M1 Mark II camera. Learn 4 essential shooting modes with step-by-step instructions.">
+  <title>Olympus E-M1 Mark II Guide | For Beginners</title>
+
+  <!-- Prevent flash of unstyled content - set theme immediately -->
+  <script>
+    (function() {
+      var stored = localStorage.getItem('olympus-guide-theme');
+      var theme = stored || 'christmas';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container header-content">
+      <div>
+        <h1 class="site-title"><a href="index.html">📷 E-M1 Mark II Guide</a></h1>
+        <p class="site-subtitle">Your friendly camera companion</p>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="tutorials/getting-started.html">Getting Started</a>
+        <a href="cheatsheet.html">Cheat Sheet</a>
+      </nav>
+
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+        <span class="icon">🎄</span>
+        <span class="label">Christmas</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="camera-icon">📸</div>
+      <h1>Master Your Olympus E-M1 Mark II</h1>
+      <p>
+        Welcome! This guide will help you get the most out of your camera with
+        <strong>4 simple shooting modes</strong> for every situation.
+        No jargon, just clear step-by-step instructions.
+      </p>
+    </section>
+
+    <section aria-labelledby="modes-heading">
+      <h2 id="modes-heading">Choose Your Shooting Mode</h2>
+      <p>Click on any mode to see detailed setup instructions and tips.</p>
+
+      <div class="modes-grid">
+        <a href="modes/portrait.html" class="mode-card" data-mode="portrait">
+          <div class="mode-icon">👤</div>
+          <h3>Portrait Mode</h3>
+          <p>Perfect for photographing people. Creates beautiful background blur to make your subject stand out.</p>
+          <span class="mode-tag">Best for: Family photos, headshots</span>
+        </a>
+
+        <a href="modes/landscape.html" class="mode-card" data-mode="landscape">
+          <div class="mode-icon">🏞️</div>
+          <h3>Landscape Mode</h3>
+          <p>Capture stunning scenery with everything in sharp focus from front to back.</p>
+          <span class="mode-tag">Best for: Nature, cityscapes, travel</span>
+        </a>
+
+        <a href="modes/action.html" class="mode-card" data-mode="action">
+          <div class="mode-icon">🏃</div>
+          <h3>Action Mode</h3>
+          <p>Freeze fast-moving subjects with lightning-quick shutter speeds.</p>
+          <span class="mode-tag">Best for: Sports, pets, kids playing</span>
+        </a>
+
+        <a href="modes/lowlight.html" class="mode-card" data-mode="lowlight">
+          <div class="mode-icon">🌙</div>
+          <h3>Low-Light Mode</h3>
+          <p>Take great photos in dim conditions without blurry results.</p>
+          <span class="mode-tag">Best for: Indoor events, evening, concerts</span>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="getting-started-heading">
+      <h2 id="getting-started-heading">New to This Camera?</h2>
+
+      <div class="tip-box info">
+        <div class="tip-title">💡 Quick Tip</div>
+        <p>
+          The E-M1 Mark II has a steep learning curve, but don't worry!
+          Start with <strong>Portrait Mode</strong> for everyday photos, then explore
+          the other modes as you get comfortable.
+        </p>
+      </div>
+
+      <div class="accordion">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="what-is-mode-dial">
+          <span>What is the Mode Dial?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div id="what-is-mode-dial" class="accordion-content" hidden>
+          <p>
+            The <strong>mode dial</strong> is the round dial on top of your camera.
+            It has letters like P, A, S, M and positions for custom modes (C1, C2, C3, C4).
+          </p>
+          <p>
+            For this guide, we'll use the <strong>A</strong> (Aperture Priority) and
+            <strong>S</strong> (Shutter Priority) modes, which give you creative control
+            while the camera handles the technical stuff.
+          </p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="super-control-panel">
+          <span>What is the Super Control Panel?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div id="super-control-panel" class="accordion-content" hidden>
+          <p>
+            Press the <strong>OK button</strong> while in shooting mode to open the
+            <strong>Super Control Panel (SCP)</strong>. This is your quick-access screen
+            for changing ISO, white balance, focus mode, and other settings without
+            digging through menus.
+          </p>
+          <p>
+            Use the arrow keys to navigate and the dials to change values.
+            It's much faster than using the menu!
+          </p>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <a href="tutorials/getting-started.html" class="btn btn-primary">
+          📖 Full Getting Started Guide
+        </a>
+        <a href="cheatsheet.html" class="btn btn-secondary">
+          📋 Print Cheat Sheet
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>
+        Made with ❤️ for camera beginners.
+        <br>
+        <small>This guide is not affiliated with OM Digital Solutions/Olympus.</small>
+      </p>
+    </div>
+  </footer>
+
+  <script src="src/js/theme.js" defer></script>
+  <script src="src/js/accordion.js" defer></script>
+</body>
+</html>

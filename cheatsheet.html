@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="christmas">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Printable quick-reference cheat sheet for Olympus E-M1 Mark II camera settings.">
+  <title>Cheat Sheet | E-M1 Mark II Guide</title>
+  <script>
+    (function() {
+      var stored = localStorage.getItem('olympus-guide-theme');
+      var theme = stored || 'christmas';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="src/css/styles.css">
+  <style>
+    /* Extra print styles for cheat sheet */
+    @media print {
+      .cheatsheet-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+      }
+      .cheatsheet-card {
+        padding: 12px !important;
+        font-size: 10pt !important;
+        page-break-inside: avoid;
+      }
+      .cheatsheet-card h3 {
+        font-size: 11pt !important;
+        margin-bottom: 8px !important;
+      }
+      .quick-ref {
+        font-size: 9pt !important;
+      }
+      h1 { font-size: 16pt !important; }
+      .print-note { display: block !important; }
+    }
+    .print-note {
+      display: none;
+      text-align: center;
+      padding: 8px;
+      background: #f0f0f0;
+      margin-bottom: 16px;
+      font-size: 10pt;
+    }
+    @media screen {
+      .print-instructions {
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: var(--border-radius);
+        padding: var(--space-lg);
+        margin-bottom: var(--space-xl);
+      }
+    }
+    @media print {
+      .print-instructions { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container header-content">
+      <div>
+        <h1 class="site-title"><a href="index.html">📷 E-M1 Mark II Guide</a></h1>
+        <p class="site-subtitle">Your friendly camera companion</p>
+      </div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="tutorials/getting-started.html">Getting Started</a>
+        <a href="cheatsheet.html" class="active">Cheat Sheet</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+        <span class="icon">🎄</span>
+        <span class="label">Christmas</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>📋 Quick Reference Cheat Sheet</h1>
+    <p class="lead">
+      All four shooting modes at a glance. Print this page and take it with you!
+    </p>
+
+    <div class="print-note">
+      Olympus E-M1 Mark II Quick Reference — olympus-guide.github.io
+    </div>
+
+    <div class="print-instructions">
+      <h3>🖨️ Print This Page</h3>
+      <p>
+        Press <strong>Ctrl+P</strong> (Windows) or <strong>Cmd+P</strong> (Mac) to print.
+        This page is optimized to fit on 1-2 pages.
+      </p>
+      <button onclick="window.print()" class="btn btn-primary">Print Cheat Sheet</button>
+    </div>
+
+    <div class="cheatsheet-grid">
+      <!-- Portrait Card -->
+      <div class="cheatsheet-card">
+        <h3>👤 C1: Portrait</h3>
+        <p><em>People with blurry backgrounds</em></p>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Mode</span>
+          <span class="cheatsheet-value">A (Aperture)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Aperture</span>
+          <span class="cheatsheet-value">f/1.8 – f/2.8</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">ISO</span>
+          <span class="cheatsheet-value">Auto (max 6400)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Focus</span>
+          <span class="cheatsheet-value">S-AF, Face/Eye</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Tip</span>
+          <span class="cheatsheet-value">Focus on the eye!</span>
+        </div>
+      </div>
+
+      <!-- Landscape Card -->
+      <div class="cheatsheet-card">
+        <h3>🏞️ C2: Landscape</h3>
+        <p><em>Scenery, everything sharp</em></p>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Mode</span>
+          <span class="cheatsheet-value">A (Aperture)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Aperture</span>
+          <span class="cheatsheet-value">f/5.6 – f/8</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">ISO</span>
+          <span class="cheatsheet-value">Auto (max 640)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Focus</span>
+          <span class="cheatsheet-value">S-AF, 1/3 into scene</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Tip</span>
+          <span class="cheatsheet-value">Tripod? Turn off IBIS</span>
+        </div>
+      </div>
+
+      <!-- Action Card -->
+      <div class="cheatsheet-card">
+        <h3>🏃 C3: Action</h3>
+        <p><em>Fast movement, sports, wildlife</em></p>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Mode</span>
+          <span class="cheatsheet-value">S (Shutter)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Shutter</span>
+          <span class="cheatsheet-value">1/1000s+</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">ISO</span>
+          <span class="cheatsheet-value">Auto (max 12800)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Focus</span>
+          <span class="cheatsheet-value">C-AF, 5×5 Group</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Drive</span>
+          <span class="cheatsheet-value">Sequential High</span>
+        </div>
+      </div>
+
+      <!-- Low-Light Card -->
+      <div class="cheatsheet-card">
+        <h3>🌙 C4: Low-Light</h3>
+        <p><em>Indoor, evening, events</em></p>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Mode</span>
+          <span class="cheatsheet-value">A or S</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Aperture</span>
+          <span class="cheatsheet-value">f/1.8 – f/2.8 (wide)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Shutter</span>
+          <span class="cheatsheet-value">1/125s+ (for people)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">ISO</span>
+          <span class="cheatsheet-value">Auto (max 6400)</span>
+        </div>
+        <div class="cheatsheet-item">
+          <span class="cheatsheet-label">Tip</span>
+          <span class="cheatsheet-value">Trust the IBIS!</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="quick-ref" style="margin-top: var(--space-2xl);">
+      <h2>Quick Reference Table</h2>
+      <table class="settings-table">
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Mode</th>
+            <th>Aperture</th>
+            <th>Shutter</th>
+            <th>ISO Max</th>
+            <th>Focus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>👤 Portrait</td>
+            <td>A</td>
+            <td>f/1.8-2.8</td>
+            <td>Auto</td>
+            <td>6400</td>
+            <td>S-AF + Face</td>
+          </tr>
+          <tr>
+            <td>🏞️ Landscape</td>
+            <td>A</td>
+            <td>f/5.6-8</td>
+            <td>Auto</td>
+            <td>640</td>
+            <td>S-AF</td>
+          </tr>
+          <tr>
+            <td>🏃 Action</td>
+            <td>S</td>
+            <td>Auto</td>
+            <td>1/1000s+</td>
+            <td>12800</td>
+            <td>C-AF + Group</td>
+          </tr>
+          <tr>
+            <td>🌙 Low-Light (people)</td>
+            <td>A/S</td>
+            <td>f/1.8-2.8</td>
+            <td>1/125s+</td>
+            <td>6400</td>
+            <td>S-AF + Face</td>
+          </tr>
+          <tr>
+            <td>🌃 Night (static)</td>
+            <td>A</td>
+            <td>f/4-5.6</td>
+            <td>Auto (IBIS)</td>
+            <td>1600</td>
+            <td>S-AF</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section style="margin-top: var(--space-2xl);">
+      <h2>Key Button Reference</h2>
+      <table class="settings-table">
+        <thead>
+          <tr>
+            <th>Button</th>
+            <th>What It Does</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>OK</strong></td>
+            <td>Opens Super Control Panel (quick settings)</td>
+          </tr>
+          <tr>
+            <td><strong>Front Dial</strong></td>
+            <td>Changes aperture (in A mode)</td>
+          </tr>
+          <tr>
+            <td><strong>Rear Dial</strong></td>
+            <td>Changes shutter speed (in S mode) or exposure compensation</td>
+          </tr>
+          <tr>
+            <td><strong>Arrow Keys</strong></td>
+            <td>Move focus point / Navigate menus</td>
+          </tr>
+          <tr>
+            <td><strong>INFO</strong></td>
+            <td>Cycle display modes / Show help text in menus</td>
+          </tr>
+          <tr>
+            <td><strong>MENU</strong></td>
+            <td>Open main menu system</td>
+          </tr>
+          <tr>
+            <td><strong>Drive Button</strong> (left side)</td>
+            <td>Hold to change drive mode (single/burst/timer)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section style="margin-top: var(--space-2xl);">
+      <h2>Saving Custom Modes</h2>
+      <ol>
+        <li>Set up all your desired settings</li>
+        <li>MENU → Shooting Menu 1 → Reset/Custom Modes</li>
+        <li>Select "Assign to Custom Mode"</li>
+        <li>Choose C1, C2, C3, or C4 and press OK</li>
+      </ol>
+      <p><em>Turn the mode dial to that position anytime to instantly recall your settings!</em></p>
+    </section>
+
+    <div class="btn-group">
+      <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+      <button onclick="window.print()" class="btn btn-primary">🖨️ Print This Page</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Made with ❤️ for camera beginners.</p>
+    </div>
+  </footer>
+
+  <script src="src/js/theme.js" defer></script>
+</body>
+</html>
